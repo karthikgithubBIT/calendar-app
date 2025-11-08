@@ -1,0 +1,115 @@
+.cal-container {
+  width: 98%;
+  max-width: 1500px;  
+  margin: 15px auto;
+  overflow-x: auto;
+  background-color: #ffffff;
+  font-family: Geneva, sans-serif;
+}
+
+.cal-table {
+  width: 100%;
+  text-align: center;
+  border-collapse: collapse;
+  border-spacing: 0;
+  table-layout: fixed;
+  background-color: azure;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid #ccc;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cal-table th {
+  background-color: antiquewhite;
+  color: black;
+  padding: 8px;
+  font-weight: 800;
+  font-size: 15px;
+  border: 1px solid #ddd;
+  text-transform: uppercase;
+  width: calc(100% / 7);
+}
+
+.cal-table td {
+  width: calc(100% / 7);
+  height: 70px;  
+  font-size: 40px;
+  font-weight: bold;
+  vertical-align: top;
+  border: 1px solid #ddd;
+  padding: 4px;
+  background-color: #ffffff;
+  transition: background 0.2s ease;
+  position: relative;
+}
+
+.cal-table td:hover {
+  background-color: #e0f2fe;
+}
+
+.other-month {
+  opacity: 0.4;
+  color: #9ca3af;
+}
+
+.date-number {
+  font-weight: 600;
+  font-size: 13px;
+  color: #111827;
+  text-align: center;
+  margin-left: 4px;
+}
+
+.today-cell .date-number {
+  border: 2px solid aquamarine;
+  color: black;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  font-weight: 600;
+  background-color: aquamarine;
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.4);
+  
+}
+
+.event-tag {
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  color: white;
+  text-align: left;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.event-tag.purple {
+  background-color: #a78bfa;
+}
+
+.event-tag.green {
+  background-color: #34d399;
+}
+
+.event-tag.blue {
+  background-color: #60a5fa;
+}
+
+@media (max-width: 600px) {
+  .cal-table th,
+  .cal-table td {
+    font-size: 11px;
+    padding: 4px;
+    height: 65px;
+  }
+
+  .date-number {
+    font-size: 11px;
+  }
+}

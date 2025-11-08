@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Team Meeting",
+    "date": "2025-11-09",
+    "start-time": "10:00 AM",
+    "end-time": "11:00 AM",
+    "duration": "1 hour"
+  },
+  {
+    "title": "Client Presentation",
+    "date": "2025-11-09",
+    "start-time": "10:30 AM",
+    "end-time": "11:00 AM",
+    "duration": "30 min"
+  },
+  {
+    "title": "Workshop",
+    "date": "2025-11-10",
+    "start-time": "02:00 PM",
+    "end-time": "04:00 PM",
+    "duration": "2 hour"
+  },
+  {
+    "title": "Workshop",
+    "date": "2026-01-10",
+    "start-time": "02:00 PM",
+    "end-time": "04:00 PM",
+    "duration": "2 hour"
+  }
+]
