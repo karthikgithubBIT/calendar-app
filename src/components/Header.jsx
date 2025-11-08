@@ -1,5 +1,5 @@
 import React from "react";
-import {FaChevronLeft, FaChevronRight, FaCalendarAlt} from 'react-icons/fa';
+import {FaChevronLeft, FaChevronRight} from 'react-icons/fa';
 
 function Header({ month, prevMonth, nextMonth }) {
   return (
