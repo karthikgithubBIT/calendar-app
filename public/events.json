@@ -26,5 +26,13 @@
     "start-time": "02:00 PM",
     "end-time": "04:00 PM",
     "duration": "2 hour"
+  },
+
+  {
+    "title": "Workshop1",
+    "date": "2026-01-10",
+    "start-time": "03:30 PM",
+    "end-time": "06:00 PM",
+    "duration": "02:30 hour"
   }
 ]
